@@ -1,0 +1,35 @@
+python-dotenv
+
+# Core agent frameworks
+langchain
+langgraph
+langchain-core
+
+# Vector store and integrations
+langchain-chroma
+chromadb
+langchain-google-genai
+google-generativeai
+watchdog
+
+# CLI and output formatting
+prompt_toolkit
+rich
+
+# Embeddings and tokenization
+tiktoken
+
+# RAG text splitters
+langchain-text-splitters
+
+# Tree-sitter for context extraction
+tree-sitter
+tree-sitter-python
+# Language pack used by chunker (ensure available or vendor if private)
+tree_sitter_language_pack
+
+# File type detection (requires libmagic on OS)
+python-magic
+
+# Data validation (LangChain v2 uses Pydantic v2)
+pydantic>=2
