@@ -16,11 +16,11 @@ Create a `.env` file with:
 
 ```
 GOOGLE_API_KEY=your_api_key_here
-COLLECTION_NAME=code_chunks
-CHROMA_DB_PATH=rag_modules/chroma_db
-SOURCE_DIRECTORY=.
-MODEL_NAME=gemini-2.0-flash-exp
-INDEXER_PATH=rag_modules/indexer
+COLLECTION_NAME=code-collection
+CHROMA_DB_PATH=/home/nitheesh/Code/CLI-AGENT/rag_modules/chroma_db
+SOURCE_DIRECTORY=/home/nitheesh/Code/CLI-AGENT
+MODEL_NAME=gemini-2.5-flash-lite
+INDEXER_PATH=/home/nitheesh/Code/CLI-AGENT/rag_modules/indexer
 ```
 
 Build the code index (optional but recommended):
